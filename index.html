@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md. Arifur Rahman Talukder — Energy Systems &amp; Climate Finance</title>
+<meta name="description" content="Portfolio of Md. Arifur Rahman Talukder — Energy Efficiency, Renewable Energy, Climate &amp; Private Sector Engagement Expert.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+<style>
+:root{
+  --bg: #0F2438;
+  --bg2: #142E46;
+  --bg3: #18354F;
+  --grid-line: rgba(233,238,242,0.055);
+  --paper: #F1EEE2;
+  --ink: #12293D;
+  --amber: #E8A33D;
+  --amber-dim: #B9812E;
+  --cyan: #6FD3D9;
+  --text: #E9F1F6;
+  --text-muted: #93AABE;
+  --text-faint: #5E7688;
+  --line: rgba(233,238,242,0.14);
+  --radius: 3px;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  background:
+    repeating-linear-gradient(0deg, var(--grid-line) 0px, var(--grid-line) 1px, transparent 1px, transparent 32px),
+    repeating-linear-gradient(90deg, var(--grid-line) 0px, var(--grid-line) 1px, transparent 1px, transparent 32px),
+    var(--bg);
+  color: var(--text);
+  font-family: 'IBM Plex Sans', sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+::selection{ background: var(--amber); color: var(--ink); }
+
+.mono{ font-family: 'IBM Plex Mono', monospace; }
+.display{ font-family: 'Space Grotesk', sans-serif; }
+
+a{ color: inherit; }
+
+/* margin rulers */
+.rule-wrap{
+  position: relative;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 56px;
+}
+.rule-wrap::before, .rule-wrap::after{
+  content:"";
+  position:absolute;
+  top:0; bottom:0;
+  width:1px;
+  background: repeating-linear-gradient(0deg, var(--line) 0 6px, transparent 6px 16px);
+  opacity:.55;
+}
+.rule-wrap::before{ left:24px; }
+.rule-wrap::after{ right:24px; }
+
+@media (max-width: 640px){
+  .rule-wrap{ padding: 0 22px; }
+  .rule-wrap::before, .rule-wrap::after{ display:none; }
+}
+
+/* corner stamp */
+.stamp{
+  position: fixed;
+  bottom: 18px;
+  right: 22px;
+  z-index: 50;
+  border: 1px solid var(--line);
+  background: rgba(15,36,56,0.85);
+  backdrop-filter: blur(6px);
+  padding: 8px 12px;
+  font-size: 10px;
+  letter-spacing: .06em;
+  color: var(--text-muted);
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 2px 14px;
+  border-radius: var(--radius);
+}
+.stamp span.k{ color: var(--amber); }
+@media (max-width: 780px){ .stamp{ display:none; } }
+
+/* nav */
+header{
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(15,36,56,0.86);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner{
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 16px 56px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 16px;
+}
+@media (max-width: 640px){ .nav-inner{ padding: 14px 20px; } }
+.brand{
+  font-family:'Space Grotesk', sans-serif;
+  font-weight:600;
+  font-size: 15px;
+  letter-spacing: .02em;
+}
+.brand .dim{ color: var(--text-muted); font-weight:400; }
+nav.links{ display:flex; gap: 22px; font-size: 12.5px; }
+nav.links a{
+  text-decoration:none;
+  color: var(--text-muted);
+  font-family: 'IBM Plex Mono', monospace;
+  letter-spacing: .04em;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+  transition: color .15s, border-color .15s;
+}
+nav.links a:hover{ color: var(--amber); border-color: var(--amber); }
+@media (max-width: 780px){ nav.links{ display:none; } }
+
+/* section scaffolding */
+section{ padding: 88px 0 8px; position: relative; }
+section:first-of-type{ padding-top: 0; }
+.sec-head{
+  display:flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 34px;
+}
+.sec-num{
+  font-family:'IBM Plex Mono', monospace;
+  color: var(--amber);
+  font-size: 12px;
+  letter-spacing: .1em;
+  white-space:nowrap;
+}
+.sec-title{
+  font-family:'Space Grotesk', sans-serif;
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.sec-line{ flex:1; height:1px; background: var(--line); }
+
+/* HERO */
+.hero{
+  padding: 64px 0 40px;
+  position: relative;
+}
+.hero-eyebrow{
+  font-family:'IBM Plex Mono', monospace;
+  font-size: 11.5px;
+  letter-spacing:.14em;
+  color: var(--cyan);
+  text-transform: uppercase;
+  display:flex; align-items:center; gap:10px;
+  margin-bottom: 22px;
+}
+.hero-eyebrow::before{ content:""; width:26px; height:1px; background: var(--cyan); }
+
+.hero h1{
+  font-family:'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: clamp(34px, 6vw, 58px);
+  line-height: 1.03;
+  letter-spacing: -0.02em;
+  max-width: 820px;
+}
+.hero h1 .accent{ color: var(--amber); }
+.hero .role{
+  margin-top: 18px;
+  font-size: clamp(15px, 2vw, 18px);
+  color: var(--text-muted);
+  max-width: 620px;
+}
+.hero .contact-row{
+  margin-top: 34px;
+  display:flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.chip{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  border:1px solid var(--line);
+  padding: 9px 14px;
+  border-radius: 999px;
+  font-family:'IBM Plex Mono', monospace;
+  font-size: 12.5px;
+  color: var(--text);
+  text-decoration:none;
+  transition: border-color .15s, background .15s;
+}
+.chip:hover{ border-color: var(--amber); background: rgba(232,163,61,0.08); }
+.chip svg{ width:14px; height:14px; stroke: var(--amber); }
+
+/* schematic diagram */
+.schematic{
+  margin-top: 56px;
+  width: 100%;
+  height: auto;
+}
+.schematic .node-label{
+  font-family:'IBM Plex Mono', monospace;
+  font-size: 11px;
+  fill: var(--text-muted);
+  letter-spacing: .02em;
+}
+.schematic .node-label.center{ fill: var(--amber); font-size:12px; }
+.schematic .wire{
+  fill:none;
+  stroke: var(--line);
+  stroke-width: 1.4;
+}
+.schematic .wire.flow{
+  stroke: var(--cyan);
+  stroke-width: 1.4;
+  stroke-dasharray: 4 6;
+  animation: dash 3.5s linear infinite;
+  opacity: .8;
+}
+@keyframes dash{ to{ stroke-dashoffset: -100; } }
+.schematic circle.hub{ fill: var(--bg2); stroke: var(--amber); stroke-width: 1.6; }
+.schematic circle.node{ fill: var(--bg2); stroke: var(--text-faint); stroke: var(--line); stroke-width: 1.4; }
+
+/* stats strip */
+.stats{
+  margin-top: 60px;
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.stat{
+  padding: 22px 18px;
+  border-right: 1px solid var(--line);
+}
+.stat:last-child{ border-right:none; }
+.stat .num{
+  font-family:'Space Grotesk', sans-serif;
+  font-weight:700;
+  font-size: clamp(22px,3vw,32px);
+  color: var(--amber);
+}
+.stat .lbl{
+  margin-top: 4px;
+  font-family:'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: .03em;
+  text-transform: uppercase;
+}
+@media (max-width: 640px){
+  .stats{ grid-template-columns: repeat(2,1fr); }
+  .stat:nth-child(2){ border-right:none; }
+}
+
+/* profile / about */
+.about-grid{
+  display:grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 44px;
+}
+@media (max-width: 780px){ .about-grid{ grid-template-columns: 1fr; } }
+.about-grid p{ color: var(--text-muted); margin-bottom: 14px; font-size: 15px; }
+.about-grid strong{ color: var(--text); font-weight: 600; }
+
+.side-card{
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+  background: var(--bg2);
+}
+.side-card h3{
+  font-family:'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: var(--amber);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.side-card ul{ list-style:none; }
+.side-card li{
+  font-size: 13.5px;
+  color: var(--text-muted);
+  padding: 7px 0;
+  border-top: 1px solid var(--grid-line);
+  display:flex; gap:8px;
+}
+.side-card li:first-child{ border-top:none; }
+.side-card li svg{ width:14px; height:14px; stroke:var(--cyan); flex-shrink:0; margin-top:2px; }
+
+/* skills */
+.skill-groups{ display:grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+@media (max-width: 780px){ .skill-groups{ grid-template-columns: 1fr; } }
+.skill-group{ border-left: 2px solid var(--amber); padding-left: 18px; }
+.skill-group h4{
+  font-family:'Space Grotesk', sans-serif;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+.tag-row{ display:flex; flex-wrap:wrap; gap:8px; }
+.tag{
+  font-family:'IBM Plex Mono', monospace;
+  font-size: 11.5px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+}
+
+/* timeline */
+.timeline{ position: relative; padding-left: 30px; }
+.timeline::before{
+  content:"";
+  position:absolute; left:6px; top:6px; bottom:6px;
+  width:1px;
+  background: var(--line);
+}
+.tl-item{ position: relative; padding-bottom: 30px; }
+.tl-item::before{
+  content:"";
+  position:absolute; left:-30px; top:4px;
+  width:9px; height:9px;
+  border-radius:50%;
+  background: var(--bg);
+  border: 2px solid var(--amber);
+}
+.tl-head{
+  cursor:pointer;
+  display:flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+.tl-role{
+  font-family:'Space Grotesk', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+}
+.tl-org{ color: var(--amber-dim); color: var(--amber); font-size: 13.5px; margin-top:3px; font-family:'IBM Plex Mono', monospace;}
+.tl-date{
+  font-family:'IBM Plex Mono', monospace;
+  font-size: 11.5px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  padding-top: 3px;
+}
+.tl-toggle{
+  flex-shrink:0;
+  width: 22px; height:22px;
+  border:1px solid var(--line);
+  border-radius: 50%;
+  display:flex; align-items:center; justify-content:center;
+  transition: transform .2s, border-color .2s;
+  margin-top: 2px;
+}
+.tl-toggle svg{ width:12px; height:12px; stroke: var(--text-muted); }
+.tl-item.open .tl-toggle{ transform: rotate(45deg); border-color: var(--amber); }
+.tl-body{
+  max-height:0;
+  overflow:hidden;
+  transition: max-height .32s ease;
+}
+.tl-item.open .tl-body{ max-height: 900px; }
+.tl-body-inner{ padding-top: 14px; color: var(--text-muted); font-size: 14px; }
+.tl-body-inner ul{ padding-left: 18px; margin-top: 6px; }
+.tl-body-inner li{ margin-bottom: 5px; }
+.tl-tag{
+  display:inline-block;
+  font-family:'IBM Plex Mono', monospace;
+  font-size: 10.5px;
+  color: var(--cyan);
+  border: 1px solid rgba(111,211,217,0.3);
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-top: 8px;
+}
+
+/* education / certs cards */
+.card-grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+@media (max-width: 900px){ .card-grid{ grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 620px){ .card-grid{ grid-template-columns: 1fr; } }
+.edu-card{
+  border:1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  background: var(--bg2);
+}
+.edu-card .yr{ font-family:'IBM Plex Mono', monospace; color:var(--amber); font-size:12px; }
+.edu-card h4{ font-family:'Space Grotesk', sans-serif; font-size:15.5px; margin: 8px 0 6px; }
+.edu-card p{ font-size:12.5px; color:var(--text-muted); }
+
+.cert-list{ list-style:none; display:grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; }
+@media (max-width: 640px){ .cert-list{ grid-template-columns: 1fr; } }
+.cert-list li{
+  display:flex; gap:10px; align-items:flex-start;
+  font-size: 13.5px; color: var(--text-muted);
+  padding: 10px 0;
+  border-top: 1px solid var(--grid-line);
+}
+.cert-list li svg{ width:15px; height:15px; stroke:var(--amber); flex-shrink:0; margin-top:2px;}
+.cert-list li .yr{ color:var(--cyan); font-family:'IBM Plex Mono', monospace; font-size:11px; }
+
+/* simple bullet list section (awards, research, exposure) */
+.plain-list{ list-style:none; }
+.plain-list li{
+  display:flex; gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--grid-line);
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.plain-list li:first-child{ border-top: none; }
+.plain-list li svg{ width:16px; height:16px; stroke:var(--amber); flex-shrink:0; margin-top:3px; }
+.plain-list li strong{ color: var(--text); }
+
+/* exposure map-ish grid */
+.exposure-grid{ display:grid; grid-template-columns: repeat(4,1fr); gap: 14px; }
+@media (max-width: 780px){ .exposure-grid{ grid-template-columns: repeat(2,1fr); } }
+.exposure-card{
+  border:1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+  text-align:center;
+}
+.exposure-card .flag{ font-size: 26px; margin-bottom: 8px; }
+.exposure-card h5{ font-family:'Space Grotesk', sans-serif; font-size: 14px; }
+.exposure-card p{ font-size: 11.5px; color: var(--text-muted); margin-top: 4px; }
+
+/* referees */
+.ref-grid{ display:grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+@media (max-width: 780px){ .ref-grid{ grid-template-columns: 1fr; } }
+.ref-card{ border:1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+.ref-card h4{ font-family:'Space Grotesk', sans-serif; font-size:14.5px; }
+.ref-card .role{ font-size:12px; color:var(--text-muted); margin: 6px 0 10px; }
+.ref-card .meta{ font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--cyan); display:block; margin-top:3px; }
+
+/* footer */
+footer{ margin-top: 90px; border-top: 1px solid var(--line); padding: 40px 0 100px; }
+.footer-inner{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+.footer-inner p{ font-size:12px; color: var(--text-faint); color:var(--text-muted); font-family:'IBM Plex Mono', monospace;}
+
+@media print{ .stamp, header, .schematic{ display:none; } }
+</style>
+</head>
+<body>
+
+<div class="stamp mono">
+  <span class="k">DWG NO.</span><span>AR—2026</span>
+  <span class="k">SCALE</span><span>1:1</span>
+  <span class="k">REV</span><span>A</span>
+  <span class="k">SHEET</span><span id="sheet-no">01/01</span>
+</div>
+
+<header>
+  <div class="nav-inner">
+    <div class="brand">MD. ARIFUR RAHMAN TALUKDER <span class="dim">— CV/2026</span></div>
+    <nav class="links">
+      <a href="#about">Profile</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="rule-wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-eyebrow">Energy Systems Engineer &amp; Climate Finance Specialist</div>
+    <h1>Designing the circuitry <span class="accent">of Bangladesh's</span> energy transition.</h1>
+    <p class="role">Certified Energy Manager and Carbon Auditing Professional working across solar PV, clean cooking, and climate finance — from feasibility study to national policy, and from village pilot to results-based-financing model.</p>
+
+    <div class="contact-row">
+      <a class="chip" href="mailto:arif.talukder093@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>arif.talukder093@gmail.com</a>
+      <a class="chip" href="tel:+8801701207783"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+880 1701‑207‑783</a>
+      <a class="chip" href="https://www.linkedin.com/in/arifur-rahman-talukder-28194266/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Dhaka, Bangladesh</span>
+    </div>
+
+    <!-- Schematic single-line diagram -->
+    <svg class="schematic" viewBox="0 0 960 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram connecting core expertise areas">
+      <!-- wires -->
+      <path class="wire flow" d="M480 110 L 480 40 L 120 40"/>
+      <path class="wire flow" d="M480 110 L 480 40 L 380 40"/>
+      <path class="wire flow" d="M480 110 L 480 40 L 620 40"/>
+      <path class="wire flow" d="M480 110 L 480 40 L 860 40"/>
+      <path class="wire" d="M480 110 L 480 180 L 200 180"/>
+      <path class="wire" d="M480 110 L 480 180 L 480 180"/>
+      <path class="wire" d="M480 110 L 480 180 L 760 180"/>
+
+      <circle class="hub" cx="480" cy="110" r="26"/>
+      <text x="480" y="115" text-anchor="middle" class="node-label center mono">ART</text>
+
+      <circle class="node" cx="120" cy="40" r="16"/>
+      <text x="120" y="20" text-anchor="middle" class="node-label mono">SOLAR PV</text>
+      <circle class="node" cx="380" cy="40" r="16"/>
+      <text x="380" y="20" text-anchor="middle" class="node-label mono">CLEAN COOKING</text>
+      <circle class="node" cx="620" cy="40" r="16"/>
+      <text x="620" y="20" text-anchor="middle" class="node-label mono">CLIMATE FINANCE</text>
+      <circle class="node" cx="860" cy="40" r="16"/>
+      <text x="860" y="20" text-anchor="middle" class="node-label mono">ENERGY POLICY</text>
+
+      <circle class="node" cx="200" cy="180" r="16"/>
+      <text x="200" y="204" text-anchor="middle" class="node-label mono">PROJECT MGMT</text>
+      <circle class="node" cx="760" cy="180" r="16"/>
+      <text x="760" y="204" text-anchor="middle" class="node-label mono">PRIVATE SECTOR</text>
+    </svg>
+
+    <div class="stats">
+      <div class="stat"><div class="num">25+</div><div class="lbl">MWp Solar Designed</div></div>
+      <div class="stat"><div class="num">$5M+</div><div class="lbl">Funding Secured</div></div>
+      <div class="stat"><div class="num">20+</div><div class="lbl">Proposals Led</div></div>
+      <div class="stat"><div class="num">11</div><div class="lbl">Positions Held</div></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="sec-head"><span class="sec-num mono">SEC. 01</span><span class="sec-title">Profile</span><span class="sec-line"></span></div>
+    <div class="about-grid">
+      <div>
+        <p><strong>Md. Arifur Rahman Talukder</strong> is a Certified Energy Manager (CEM) and Carbon Auditing Professional (CAP) with degrees spanning Electrical &amp; Electronics Engineering (UIU), Renewable Energy Technology (University of Dhaka), and Development Studies (BUP) — a rare combination of technical design, economic analysis, and development practice.</p>
+        <p>Over more than a decade he has moved between roles as system designer, project lead, and policy advisor: auditing power plants and green buildings for Bangladesh Bank's Green Transformation Fund, designing and installing multi‑megawatt solar rooftop and irrigation systems, and building results‑based‑financing models that have scaled clean cooking to tens of thousands of households.</p>
+        <p>He currently leads iDE Bangladesh's <strong>Clean Cooking Scale‑Up project</strong>, driving a 275% year‑on‑year sales increase in electric cooking adoption, while sitting on national technical committees shaping Bangladesh's clean cooking, biogas, and agrivoltaics guidelines.</p>
+      </div>
+      <div class="side-card">
+        <h3>Core Credentials</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="m8.21 13.89-1.55 6.36L12 17.5l5.34 2.75-1.55-6.36"/></svg>Certified Carbon Auditor Professional (CAP), AEE USA — 2025</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="m8.21 13.89-1.55 6.36L12 17.5l5.34 2.75-1.55-6.36"/></svg>National Certified Energy Manager (CEM), SREDA — 2023</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="m8.21 13.89-1.55 6.36L12 17.5l5.34 2.75-1.55-6.36"/></svg>Institution of Engineers, Bangladesh — M/44197</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="m8.21 13.89-1.55 6.36L12 17.5l5.34 2.75-1.55-6.36"/></svg>National Trainer, Biogas Technology (SREDA)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="sec-head"><span class="sec-num mono">SEC. 02</span><span class="sec-title">Skills &amp; Tools</span><span class="sec-line"></span></div>
+    <div class="skill-groups">
+      <div class="skill-group">
+        <h4>Technical Design &amp; Engineering</h4>
+        <div class="tag-row">
+          <span class="tag">Solar PV System Design</span><span class="tag">Feasibility Study</span>
+          <span class="tag">Energy Auditing</span><span class="tag">Electric Cooking</span>
+          <span class="tag">Energy Storage</span><span class="tag">MEPS Development</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>Project &amp; Financial Leadership</h4>
+        <div class="tag-row">
+          <span class="tag">Donor &amp; Consortium Mgmt</span><span class="tag">Budgeting &amp; Cost Control</span>
+          <span class="tag">Results‑Based Financing</span><span class="tag">Access to Finance (A2F)</span>
+          <span class="tag">Milestone Project Design</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>Market &amp; Enterprise Development</h4>
+        <div class="tag-row">
+          <span class="tag">B2B / B2C</span><span class="tag">Pay‑As‑You‑Go Models</span>
+          <span class="tag">Private Sector Engagement</span><span class="tag">Digital Marketing</span>
+          <span class="tag">Entrepreneurship Modelling</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>Software</h4>
+        <div class="tag-row">
+          <span class="tag">AutoCAD</span><span class="tag">PVsyst</span><span class="tag">Helioscope</span>
+          <span class="tag">MATLAB</span><span class="tag">Proteus</span><span class="tag">Eagle</span><span class="tag">C</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="sec-head"><span class="sec-num mono">SEC. 03</span><span class="sec-title">Experience</span><span class="sec-line"></span></div>
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="sec-head"><span class="sec-num mono">SEC. 04</span><span class="sec-title">Education</span><span class="sec-line"></span></div>
+    <div class="card-grid">
+      <div class="edu-card">
+        <div class="yr mono">2021</div>
+        <h4>Masters in Development Studies</h4>
+        <p>Bangladesh University of Professionals (BUP) · Major: Development Economics · Above 75%</p>
+      </div>
+      <div class="edu-card">
+        <div class="yr mono">2020</div>
+        <h4>MSc. Renewable Energy Technology</h4>
+        <p>University of Dhaka (DU) · Thesis: Solar PV E‑Waste Management &amp; Resource Recovery · Above 75%</p>
+      </div>
+      <div class="edu-card">
+        <div class="yr mono">2014</div>
+        <h4>BSc. Electrical &amp; Electronics Engineering</h4>
+        <p>United International University · Thesis: Wireless Sensor Network Security Protocol · Above 76%</p>
+      </div>
+    </div>
+
+    <div class="sec-head" style="margin-top:52px;"><span class="sec-num mono">SEC. 04.1</span><span class="sec-title" style="font-size:18px;">Certificate Courses</span><span class="sec-line"></span></div>
+    <ul class="cert-list">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m22 4-10 10-3-3"/></svg><span>Certified Carbon Auditor Professional (CAP), AEE USA <span class="yr">2025</span></span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m22 4-10 10-3-3"/></svg><span>National Certified Energy Manager (CEM), SREDA <span class="yr">2023</span></span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m22 4-10 10-3-3"/></svg><span>Advanced Photovoltaics System, Germany <span class="yr">2022</span></span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m22 4-10 10-3-3"/></svg><span>Energy Management &amp; Conservation, BUP <span class="yr">2019</span></span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m22 4-10 10-3-3"/></svg><span>Fundamentals of Fundraising, Philanthropy University</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m22 4-10 10-3-3"/></svg><span>AutoCAD &amp; PVsyst Designing <span class="yr">2018</span></span></li>
+    </ul>
+  </section>
+
+  <!-- RESEARCH / PUBLICATIONS -->
+  <section id="research">
+    <div class="sec-head"><span class="sec-num mono">SEC. 05</span><span class="sec-title">Publications &amp; Research</span><span class="sec-line"></span></div>
+    <ul class="plain-list">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span><strong>Journal:</strong> Solar e‑Cooking — A Proposition for Solar Home System Integrated Clean Cooking · DOI:10.3390/en11112933</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span><strong>Conference:</strong> Fan Driven Improved Cookstove for Off‑grid Rural Areas · ICDRET‑2018, Nepal</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><strong>Co‑Investigator:</strong> Solar PV‑powered low‑cost inverter‑less grid‑integrated cooking solution · MECS, UK</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><strong>Principal Investigator:</strong> Hot plate‑based improved cook stove using low‑power air blower · HEP, SREDA</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Research team, E‑cooker Network for Urban Slums · University of Southampton, UK</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Agro‑photovoltaics design &amp; optimization · East West University, Purdue University, BAU</span></li>
+    </ul>
+  </section>
+
+  <!-- AWARDS & MEMBERSHIP -->
+  <section id="awards">
+    <div class="sec-head"><span class="sec-num mono">SEC. 06</span><span class="sec-title">Awards &amp; Memberships</span><span class="sec-line"></span></div>
+    <div class="about-grid">
+      <div class="side-card">
+        <h3>Awards</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="m8.21 13.89-1.55 6.36L12 17.5l5.34 2.75-1.55-6.36"/></svg>Champion, Power &amp; Energy Hackathon 2017 — Clean Cook Stove (Team Leader)</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="m8.21 13.89-1.55 6.36L12 17.5l5.34 2.75-1.55-6.36"/></svg>1st Runner‑up, Power &amp; Energy Week 2016 — Smart Irrigation System</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="m8.21 13.89-1.55 6.36L12 17.5l5.34 2.75-1.55-6.36"/></svg>Govt. Talent Pool Scholarship — Class Eight &amp; Class Five</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="m8.21 13.89-1.55 6.36L12 17.5l5.34 2.75-1.55-6.36"/></svg>National Trainer, Biogas Technology — SREDA</li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <h3>Professional Memberships</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Institution of Engineers, Bangladesh (IEB) — M/44197</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>National Guidelines on Biogas Technology — Editorial Committee</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Bangladesh CAP for Clean Cookstoves — Review Committee</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Bangladesh Biogas Development Foundation (BBDF)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERNATIONAL EXPOSURE -->
+  <section id="exposure">
+    <div class="sec-head"><span class="sec-num mono">SEC. 07</span><span class="sec-title">International Exposure</span><span class="sec-line"></span></div>
+    <div class="exposure-grid">
+      <div class="exposure-card"><div class="flag">🇺🇬</div><h5>Uganda</h5><p>SNV Global Energy Sector Leader exposure visit</p></div>
+      <div class="exposure-card"><div class="flag">🇳🇵</div><h5>Nepal</h5><p>ICDRET'18 Conference, Kathmandu</p></div>
+      <div class="exposure-card"><div class="flag">🇰🇪</div><h5>Kenya</h5><p>Future ICS &amp; e‑cooking workshop, Nairobi</p></div>
+      <div class="exposure-card"><div class="flag">🇮🇳</div><h5>India</h5><p>Community solar micro‑grid learning visit, Mumbai</p></div>
+    </div>
+  </section>
+
+  <!-- REFEREES -->
+  <section id="referees">
+    <div class="sec-head"><span class="sec-num mono">SEC. 08</span><span class="sec-title">Referees</span><span class="sec-line"></span></div>
+    <div class="ref-grid">
+      <div class="ref-card">
+        <h4>Sameer Karki</h4>
+        <div class="role">Country Director, iDE Bangladesh</div>
+        <span class="meta mono">skarki@ideglobal.org</span>
+        <span class="meta mono">+880 1329‑657391</span>
+      </div>
+      <div class="ref-card">
+        <h4>Dr. Mohammad Rezwan Khan</h4>
+        <div class="role">Chairman, PGCB Bangladesh · Emeritus Professor, EEE, UIU</div>
+        <span class="meta mono">rezwanm@uiu.ac.bd</span>
+        <span class="meta mono">+880 1716‑048946</span>
+      </div>
+      <div class="ref-card">
+        <h4>Ms. Salima Jahan</h4>
+        <div class="role">Former Additional Secretary, Renewable Energy, SREDA</div>
+        <span class="meta mono">jahansalima@yahoo.co.uk</span>
+        <span class="meta mono">+880 1843‑246976</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FOOTER -->
+  <section id="contact" style="padding-bottom: 20px;">
+    <div class="sec-head"><span class="sec-num mono">SEC. 09</span><span class="sec-title">Get in Touch</span><span class="sec-line"></span></div>
+    <div class="contact-row">
+      <a class="chip" href="mailto:arif.talukder093@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Email</a>
+      <a class="chip" href="tel:+8801701207783"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a>
+      <a class="chip" href="https://www.linkedin.com/in/arifur-rahman-talukder-28194266/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="rule-wrap">
+    <div class="footer-inner">
+      <p>© 2026 Md. Arifur Rahman Talukder — House# KA‑81, Joar Sahara Bazar, Vatara, Dhaka‑1229</p>
+      <p>Built as an interactive CV / portfolio</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+lucide.createIcons();
+
+const experience = [
+  {
+    role: "Co‑PI, Agrivoltaics‑on‑Rice (AVR) Feasibility Project",
+    org: "BEPRC, Bangladesh",
+    date: "Oct 2025 — Present",
+    tag: "Agrivoltaics",
+    points: [
+      "Support technical design, installation and operation of agrivoltaic systems",
+      "Contribute to financial model development, including profit‑sharing and crop insurance",
+      "Oversee digital monitoring and dMRV framework for carbon credit calculation",
+      "Synthesize findings into draft technical &amp; financial feasibility guidelines for national policy"
+    ]
+  },
+  {
+    role: "Project Manager, Clean Cooking Scale‑Up (CCSU)",
+    org: "iDE, Bangladesh",
+    date: "Nov 2023 — Present",
+    tag: "Clean Cooking · RBF",
+    points: [
+      "Promote sales &amp; utilization of 51,000 eCook stoves through inclusive business models",
+      "Boosted 275% sales increase in 2025 vs. previous year applying MSD &amp; HCD tools",
+      "Trained &amp; established 2,000+ new business enterprises in electric cooking",
+      "Recruited &amp; developed 1,000+ community sales agents for last‑mile access",
+      "Integrated 10+ microfinance institutions for access‑to‑finance (A2F)",
+      "Initiated 3 RBF business models: Promotion to Earn, Promotion‑based Payment, Cook to Earn",
+      "Developing the Voluntary National Electric Cooking Scale‑Up Roadmap 2030"
+    ]
+  },
+  {
+    role: "Honorary Advisor — Energy Efficiency &amp; Renewable Energy",
+    org: "Eco Energy Engineering &amp; Consultancy, Bangladesh",
+    date: "Jan 2023 — Present",
+    tag: "Energy Audit",
+    points: [
+      "Conduct energy &amp; carbon footprint audits, identifying optimization opportunities",
+      "Support Designated Consumers preparing Annual Energy Audit Reports for SREDA",
+      "Conduct BEEER and Bangladesh Bank‑accredited Green Building audits",
+      "Deliver industrial &amp; corporate EE/RE capacity‑development training"
+    ]
+  },
+  {
+    role: "Head of Engineering &amp; Project Development",
+    org: "Eresi Solar Aps, Denmark",
+    date: "Jul 2023 — Sep 2023",
+    tag: "Solar EPC",
+    points: [
+      "Project development, engineering &amp; design, O&amp;M, site visits and bank liaison",
+      "Conducted 15+ industrial rooftop client visits, securing 8 MWp of projects"
+    ]
+  },
+  {
+    role: "Institutional Advisor — CLASP Consultancy",
+    org: "CLASP, Washington DC, USA",
+    date: "Jun 2023 — 2024",
+    tag: "Standards &amp; Labeling",
+    points: [
+      "Liaised with SREDA, BSTI and Power Division on testing protocols and MEPS",
+      "Coordinated the national labeling program for LED &amp; electric cooking appliances"
+    ]
+  },
+  {
+    role: "Head of Business Development &amp; Engineering",
+    org: "KFL Solartech Ltd, Dhaka",
+    date: "Mar 2023 — Jun 2023",
+    tag: "Solar EPC",
+    points: [
+      "Developed techno‑commercial offers for MWp‑range industrial &amp; commercial rooftop solar (CAPEX/OPEX)",
+      "Delivered 10 MWp of industrial solar rooftop business and 1 MWp installation"
+    ]
+  },
+  {
+    role: "Head of Engineering &amp; Business Development",
+    org: "Bright Green Renewables, Dhaka",
+    date: "Dec 2022 — Feb 2023",
+    tag: "Feasibility",
+    points: [
+      "Techno‑financial market research on institutional &amp; community rooftop solar feasibility",
+      "Won 50K USD UNDP Small Grant Project for climate‑adaptive haor livelihoods"
+    ]
+  },
+  {
+    role: "Clean Cooking Expert — Short‑Term Consultancy",
+    org: "New Vision Consultancy (World Bank study), Dhaka",
+    date: "Sep 2022 — Dec 2022",
+    tag: "Policy",
+    points: [
+      "Assessed clean cooking coverage &amp; barriers in Cox's Bazar for refugee/host communities",
+      "Produced investment action plan toward 100% clean cooking coverage"
+    ]
+  },
+  {
+    role: "Country Project Coordinator — Energy Sector Country Focal",
+    org: "SNV Netherlands Development Organisation, Dhaka",
+    date: "Feb 2020 — Oct 2022",
+    tag: "Programme Leadership",
+    points: [
+      "Led SNV Bangladesh's energy sector strategy, M&amp;E and donor reporting",
+      "Raised proposals across FCDO (EUR 1M), RVO/EnDev (EUR 250K &amp; 1.9M) and more",
+      "Technical lead of ICS Nexus Briquette Market Study across 5 districts"
+    ]
+  },
+  {
+    role: "Programme Officer — Renewable Energy",
+    org: "Practical Action, Dhaka",
+    date: "Sep 2017 — Feb 2020",
+    tag: "Field Engineering",
+    points: [
+      "Technical design of decentralized RE solutions: mini/micro/nano solar grids, ICS, waste‑to‑biogas",
+      "Led proposal development for ADB/BREB, GIZ, UNICEF and UNDP‑funded projects"
+    ]
+  },
+  {
+    role: "Research Assistant",
+    org: "CER, United International University",
+    date: "Oct 2015 — Sep 2017",
+    tag: "R&amp;D",
+    points: [
+      "Designed low‑cost energy‑efficient appliances for base‑of‑pyramid users (EPSRC/DFID‑funded)",
+      "Designed a solar PV e‑cookstove prototype and forced‑draught improved cook stove",
+      "Published 1 journal paper and 1 conference paper"
+    ]
+  },
+  {
+    role: "Project Engineer",
+    org: "BUET (World Bank project)",
+    date: "Feb 2015 — Oct 2015",
+    tag: "Field Audit",
+    points: [
+      "Technical audit of IDCOL Solar Home Systems across 12 districts of Bangladesh",
+      "Collected customer &amp; energy usage data to support national SHS performance reporting"
+    ]
+  }
+];
+
+const tl = document.getElementById('timeline');
+experience.forEach((e, i) => {
+  const item = document.createElement('div');
+  item.className = 'tl-item' + (i === 0 ? ' open' : '');
+  item.innerHTML = `
+    <div class="tl-head">
+      <div>
+        <div class="tl-role">${e.role}</div>
+        <div class="tl-org">${e.org}</div>
+      </div>
+      <div style="display:flex; align-items:flex-start; gap:12px;">
+        <div class="tl-date">${e.date}</div>
+        <div class="tl-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div>
+      </div>
+    </div>
+    <div class="tl-body"><div class="tl-body-inner">
+      <ul>${e.points.map(p => `<li>${p}</li>`).join('')}</ul>
+      <span class="tl-tag">${e.tag}</span>
+    </div></div>
+  `;
+  item.querySelector('.tl-head').addEventListener('click', () => {
+    item.classList.toggle('open');
+  });
+  tl.appendChild(item);
+});
+</script>
+
+</body>
+</html>
